@@ -1,0 +1,4 @@
+kit/
+bundle-*.tar.gz
+STATUS.md
+__pycache__/
